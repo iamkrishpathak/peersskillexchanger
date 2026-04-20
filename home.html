@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peer Skill Exchange</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- The <header> HTML element represents introductory content, typically a group of introductory or navigational aids. It may contain some heading elements but also a logo, a search form, an author name, and other elements. -->
+    <header>
+        <h1>Peer Skill Exchange</h1>
+        <!-- The <nav> HTML element represents a section of a page whose purpose is to provide navigation links, either within the current document or to other documents. Common examples of navigation sections are menus, tables of contents, and indexes. -->
+        <nav>
+            <ul>
+                <li><a href="./home.html">Home</a></li>
+                <li><a href="./groups.html">Peer Groups</a></li>
+                <li><a href="./skills.html">Skills</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="home">
+            <h2>Welcome to Peer Skill Exchange</h2>
+            <p>Connect with peers to share and learn new skills in a collaborative environment.</p>
+        </section>
+        <section id="groups">
+            <h2>Peer Groups</h2>
+            <div class="group">
+                <h3>College</h3>
+                <div class="student">
+                    <h4>Student Profile</h4>
+                    <p><strong>Skills:</strong> Frontend (HTML5, CSS3, JS, ReactJS)</p>
+                    <button class="connect-btn">Connect</button>
+                </div>
+            </div>
+            <!-- Add more groups as needed -->
+        </section>
+        <section id="skills">
+            <h2>Available Skills</h2>
+            <ul class="skills-list">
+                <li>
+                    <span>HTML5</span>
+                    <div class="skill-actions">
+                        <button class="view-btn" data-skill="HTML5">View</button>
+                        <button class="apply-btn" data-skill="HTML5">Apply</button>
+                    </div>
+                </li>
+                <li>
+                    <span>CSS3</span>
+                    <div class="skill-actions">
+                        <button class="view-btn" data-skill="CSS3">View</button>
+                        <button class="apply-btn" data-skill="CSS3">Apply</button>
+                    </div>
+                </li>
+                <li>
+                    <span>JavaScript</span>
+                    <div class="skill-actions">
+                        <button class="view-btn" data-skill="JavaScript">View</button>
+                        <button class="apply-btn" data-skill="JavaScript">Apply</button>
+                    </div>
+                </li>
+                <li>
+                    <span>ReactJS</span>
+                    <div class="skill-actions">
+                        <button class="view-btn" data-skill="ReactJS">View</button>
+                        <button class="apply-btn" data-skill="ReactJS">Apply</button>
+                    </div>
+                </li>
+            </ul>
+        </section>
+        <!-- Application Modal -->
+        <div id="applicationModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2>Apply for <span id="skillName"></span></h2>
+                <form id="applicationForm">
+                    <label for="fullName">Full Name:</label>
+                    <input type="text" id="fullName" name="fullName" required>
+                    
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                    
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone" required>
+                    
+                    <label for="experience">Experience Level:</label>
+                    <select id="experience" name="experience" required>
+                        <option value="">Select Level</option>
+                        <option value="beginner">Beginner</option>
+                        <option value="intermediate">Intermediate</option>
+                        <option value="advanced">Advanced</option>
+                    </select>
+                    
+                    <label for="message">Why are you interested in this skill?</label>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+                    
+                    <button type="submit" class="submit-btn">Submit Application</button>
+                </form>
+            </div>
+        </div>
+        <!-- Skill Details Modal -->
+        <div id="skillDetailsModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2><span id="detailsSkillName"></span> Opportunity</h2>
+                <div id="skillDetails"></div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2026 Peer Skill Exchange. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
